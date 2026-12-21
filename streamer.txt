@@ -1,0 +1,13 @@
+# streamer.txt — extra capture apps for Streamer Mode stealth.
+# Lives next to the deployed ChamsController.dll (BlueStacks folder).
+# One exe name per line, '#' starts a comment. Built-in list already covers
+# OBS, Streamlabs, XSplit, Medal, Bandicam, Action!, Fraps, Camtasia, ShareX,
+# Xbox Game Bar, Snipping Tool, AnyDesk, TeamViewer, Parsec, RustDesk, VNC.
+#
+# Discord is always running, so it is NOT built in: uncomment the line below
+# only if you go live / screenshare from Discord. While Discord is open the
+# chams rows will be suspended (OFF) and come back when Discord closes.
+#discord.exe
+#zoom.exe
+#ms-teams.exe
+#webexmta.exe
